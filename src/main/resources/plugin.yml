@@ -1,0 +1,6 @@
+name: SafeMine
+version: '1.0'
+main: top.vulpine.safeMine.SafeMine
+api-version: '1.21'
+authors: [ VulpineFriend87 ]
+website: https://vulpine.top

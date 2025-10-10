@@ -1,0 +1,24 @@
+# SafeMine - By VulpineFriend87
+
+# Possible values: DEBUG, INFO, WARN, ERROR
+log_level: INFO
+
+# List of block types to check around the block that's being broken
+blocks:
+  - LAVA
+  - WATER
+
+# Actions to perform when a player is breaking a block contained in the "blocks" list
+# Action template:
+#
+# <required> [optional]
+#
+# - "[COMMAND] <console/player>; <command without slash>"
+# - "[TITLE] <global/player>; <title>; [subtitle]; [fadeIn]; [stay]; [fadeOut]"
+# - "[ACTIONBAR] <global/player>; <message>"
+# - "[MESSAGE] <global/player>; <message>"
+# - "[SOUND] <global/player>; <sound>; [volume]; [pitch]"
+# - "[DELAY] <milliseconds>"
+actions:
+  - "[MESSAGE] player; &cYou are breaking a block which has &4%block% &cnext to it!"
+  - "[SOUND] player; ENTITY_VILLAGER_NO; 1; 1"
